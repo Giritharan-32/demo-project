@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Table</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 60%;
+            margin: 30px auto;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+<h2 align="center">User Registration</h2>
+
+<form action="" method="POST" enctype="multipart/form-data" class="upload-box">
+    {% csrf_token %}
+    <table>
+        <tr>
+            <th>Field</th>
+            <th>Input</th>
+        </tr>
+
+        <tr>
+            <td>Name</td>
+            <td><input type="text" name="name" required></td>
+        </tr>
+
+        <tr>
+            <td>Gmail</td>
+            <td><input type="email" name="gmail" required></td>
+        </tr>
+
+        <tr>
+            <td>Password</td>
+            <td><input type="password" name="password" required></td>
+        </tr>
+
+        <tr>
+            <td>Upload Image</td>
+            <td><input type="file" name="image" accept="image/*"></td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <input type="submit" value="Submit">
+            </td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
+

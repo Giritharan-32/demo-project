@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+  <title>home</title>
+  
+</head>
+<body>
+  <table border="">
+    <tr>
+      <th>username</th>
+      <th>Gmail</th>
+      <th>password</th>
+      <th>image</th>
+    </tr>
+    {% for x in userdata %}
+        <td>{{ x.name}}</td>
+        <td>{{ x.Gmail}}</td>
+        <td>{{ x.password}}</td>  
+    {% endfor %}
+  
+  </table>
+
+  <a href="{% url 'registerpage' %}">register</a>
+  <a href="{% url 'logoutpage' %}">logout</a>
+   
+</body>
+</html>
